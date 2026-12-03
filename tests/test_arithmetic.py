@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Arithmetic group, worked examples [UM ch. 4; ALP ch. 3] and the AC rules."""
 
 from __future__ import annotations

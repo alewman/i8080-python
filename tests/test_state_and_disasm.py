@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """CPUState, the Flags type, and the disassembler."""
 
 from __future__ import annotations

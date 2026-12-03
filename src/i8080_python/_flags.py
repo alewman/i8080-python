@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The 8080 flag byte (the low byte of the PSW) and its bit masks.
 
     bit:   7   6   5   4   3   2   1   0

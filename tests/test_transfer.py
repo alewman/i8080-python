@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Data transfer group, worked examples [UM ch. 4]."""
 
 from __future__ import annotations

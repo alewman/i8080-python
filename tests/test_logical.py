@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Logical group, worked examples [UM ch. 4; ALP ch. 3]."""
 
 from __future__ import annotations

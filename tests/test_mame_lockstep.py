@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 5: lockstep against MAME 0.285 on ``invaders`` (emulator-derived detector).
 
 The full comparison needs MAME's trace (``python scripts/mame_trace.py``) and

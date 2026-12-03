@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The JSON Lines conformance trace."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Readable, pure-Python Intel 8080A instruction-core reference implementation."""
 
 from i8080_python.console import CommandDebugger, CommandError, CommandResult

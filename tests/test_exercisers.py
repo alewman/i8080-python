@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rungs 2 and 3: the CP/M exercisers under the ``cpm-minimal`` host.
 
 The programs are fetched, hash-pinned, into the gitignored tests/exercisers/

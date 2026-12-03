@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Public 8080 CPU API.
 
 The instruction groups live in private mixins named after the five groups of

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Fetch the pinned CP/M 8080 exerciser programs into tests/exercisers/.
 
 Nothing fetched here is committed. Every file is pinned by SHA-256 to the

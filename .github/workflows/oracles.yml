@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 # Rung 3: 8080EXM, whose 25 CRCs were captured on real 8080A chips. About
 # 2.9 billion instructions: ~2.5 minutes under PyPy, hours under CPython, so
 # weekly and on demand rather than on every push. CPUTEST is proprietary and

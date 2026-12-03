@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Stack, I/O, and machine control group [UM ch. 4]: PUSH POP XTHL SPHL IN OUT EI DI HLT NOP."""
 
 

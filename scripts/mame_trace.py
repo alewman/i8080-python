@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Produce MAME 0.285's per-instruction trace of ``invaders`` for rung 5.
 
 Runs the recipe in docs/mame-oracle.md in a fresh directory (default

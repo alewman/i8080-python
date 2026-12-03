@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 5: lockstep against MAME 0.285's trace of ``invaders`` (the detector).
 
 Runs the real Space Invaders program on an ``invaders`` host and compares the

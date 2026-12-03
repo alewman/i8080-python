@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Arithmetic group [UM ch. 4]: ADD ADC SUB SBB and their immediates, INR DCR INX DCX DAD DAA.
 
 The auxiliary-carry rules are the ones the hardware-captured 8080EXM CRCs pin

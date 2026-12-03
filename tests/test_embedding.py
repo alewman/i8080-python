@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The embedding contract: the bus is four callables the host passes in.
 
 Same shape as z80-python 0.4.0 and m6800-python, so a host written for one

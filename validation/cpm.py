@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The ``cpm-minimal`` host: just enough CP/M to run the 8080 exercisers.
 
 Loads a ``.COM`` at 0x0100 and supplies two traps checked before every step,

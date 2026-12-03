@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Load a program and step through it: ``python -m i8080_python``.
 
     python -m i8080_python --load program.bin@0x100 --pc 0x100

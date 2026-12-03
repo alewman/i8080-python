@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Side-effect-free structured disassembly of all 256 8080 opcodes, in Intel syntax.
 
 Operands print as Intel's assembler writes them: registers by name (``M`` for

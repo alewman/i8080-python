@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The command debugger and the ``python -m i8080_python`` front end."""
 
 from __future__ import annotations

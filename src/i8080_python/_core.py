@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """CPU state, fetch, stack, register selection, and the lifecycle boundaries."""
 
 from i8080_python._flags import Flags

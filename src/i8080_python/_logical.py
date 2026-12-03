@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Logical group [UM ch. 4]: ANA XRA ORA CMP and their immediates, RLC RRC RAL RAR, CMA CMC STC."""
 
 

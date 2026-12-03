@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Conformance traces: the core's observable behavior, one boundary per JSON line.
 
 The shape is z80-python's version-1 trace (its docs/trace-schema.md) with an

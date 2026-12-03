@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Branch group [UM ch. 4]: every condition both ways, with the 8080's state counts."""
 
 from __future__ import annotations

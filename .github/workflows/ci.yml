@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 # Rungs 1, 2, and 4 on every push: the per-opcode and lifecycle tests, the
 # readability contract, and 8080PRE/TST8080 under cpm-minimal (the pinned
 # exercisers are fetched by hash; nothing is vendored). Rung 3 (8080EXM)

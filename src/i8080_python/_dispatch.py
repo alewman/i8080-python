@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Opcode dispatch: one explicit if-chain over all 256 byte values.
 
 The chain is ordered as the 8080's decoder splits an opcode, ``xx yyy zzz``:

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Stack, I/O, and machine control group; and the twelve undocumented opcodes."""
 
 from __future__ import annotations

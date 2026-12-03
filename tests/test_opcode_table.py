@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Every one of the 256 opcodes: its state count and which flags it may touch.
 
 The grid below is transcribed by hand from Intel's "Summary of Processor

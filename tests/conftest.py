@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """A flat 64 KiB test machine with recorded port traffic."""
 
 from __future__ import annotations

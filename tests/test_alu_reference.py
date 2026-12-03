@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """The ALU against a second, independently written statement of the flag rules.
 
 The core computes AC with the XOR trick (bit 4 of a ^ b ^ result). This file

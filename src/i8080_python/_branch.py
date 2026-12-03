@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Branch group [UM ch. 4]: JMP, Jcc, CALL, Ccc, RET, Rcc, RST, PCHL.
 
 Conditions are CCC = NZ Z NC C PO PE P M. The 8080's costs differ from the

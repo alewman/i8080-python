@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Data transfer group [UM ch. 4]: MOV, MVI, LXI, LDA, STA, LHLD, SHLD, LDAX, STAX, XCHG.
 
 No instruction in this group touches the flags.

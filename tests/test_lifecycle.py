@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Rung 4: interrupt, HLT, and RESET behavior at instruction boundaries.
 
 No hardware oracle covers any of this (docs/validation.md); each test cites
