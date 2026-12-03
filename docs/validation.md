@@ -12,14 +12,20 @@ superzazu/8080's state totals for every exerciser. The claim does not cover
 per-state bus timing (the core returns totals), the 8228's multi-byte
 interrupt injection (refused), HOLD, or any machine beyond the CPU.
 
-## Certification record: commit `fd47550` (2026-09-21)
+## Certification record: commit `f1b2f7f` (2026-09-21)
+
+The hashes in this record are main's since the history rewrite of 2026-11-21, which removed a
+machine path naming a ROM mirror. Matched by subject and tree: `f1b2f7f` is the record's
+`fd47550` and `8f33de6` its `6c08ccd` (each differs from the old commit only in that path, in
+`docs/mame-oracle.md`, `scripts/mame_trace.py` and `validation/mame_lockstep.py`); `fbc099c` is
+`c9cc11c` (the same tree).
 
 Reproduced on Linux x86_64 under CPython 3.14.4 and PyPy 7.3.20 (Python
 3.11.13), with the exercisers at the SHA-256 values in
 [Pinned artifacts](#pinned-artifacts), MAME 0.285 (`$MAME`, here
 `/usr/games/mame`), and the non-merged `invaders.zip` read in place from
 `$MAME_ROMPATH`. Every figure below was produced
-at `fd47550` from a clean tree. That commit is the 0.2.0 development line:
+at `f1b2f7f` from a clean tree. That commit is the 0.2.0 development line:
 the bus became four callables the host passes in, and the debugger, console
 and CLI were added. The instruction semantics did not change, and re-running
 every rung is what says so.
@@ -35,7 +41,7 @@ every rung is what says so.
 
 **Interpreter for rung 3.** Both interpreters run 8080EXM; PyPy is roughly
 an order of magnitude faster, so it is the one to use. The previous record,
-at `6c08ccd`, had the same instruction and state totals with CPython at
+at `8f33de6`, had the same instruction and state totals with CPython at
 1,890.1 s and PyPy at 160.1 s. Read the CPython figures as wall-clock on a
 shared machine, not as a benchmark: this run overlapped other users' work at
 load average ~32, against ~13 for the previous one. PyPy, 159.2 s against
@@ -56,7 +62,7 @@ demand. Its first scheduled run, on 2026-09-28, never started: the account's
 Actions spending limit had been reached, and GitHub reports that as a job
 failure with no log. The repository became public on 2026-10-04, which puts
 it on free standard runners, and the gate then ran for the first time on
-2026-10-05 at `c9cc11c`: all 25 CRCs, PyPy 3.11.16, 299 s (run
+2026-10-05 at `fbc099c`: all 25 CRCs, PyPy 3.11.16, 299 s (run
 37248600713). Before that date the weekly gate was configuration that had
 never executed; the hardware CRCs were, and still are, certified locally as
 recorded above.
@@ -76,7 +82,7 @@ manual-cited unit tests alone (rung 4).
 **A longer run, beyond the rung.** `python scripts/mame_trace.py --seconds
 30 --out DIR` into the attract mode's demo game, then the same lockstep,
 matched **6,944,603 lines and 3,556 interrupt acceptances** with no
-divergence (26.5 s under PyPy at `6c08ccd`; the 328 MB log is not kept).
+divergence (26.5 s under PyPy at `8f33de6`; the 328 MB log is not kept).
 That run executes 118 distinct opcodes, 54 of Intel's 78 mnemonics. It
 never executes `ACI ADC CC CM CMC CP CPE CPO DAA DI HLT JP JPE JPO RAL RM RP
 RPE RPO SBB SPHL STAX XRI`, or `RST` from memory; `RST` runs only as the

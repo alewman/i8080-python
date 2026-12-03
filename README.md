@@ -1,5 +1,9 @@
 # i8080-python
 
+> **Lineage:** **i8080-python** → (i8080-rust, not built) · invaders-python pins it · fixes
+> start in i8080-python and flow down by merges ·
+> [family charter](https://github.com/alewman/emulator-lineage/blob/main/docs/charter.md)
+
 [![CI](https://github.com/alewman/i8080-python/actions/workflows/ci.yml/badge.svg)](https://github.com/alewman/i8080-python/actions/workflows/ci.yml)
 [![Oracles](https://github.com/alewman/i8080-python/actions/workflows/oracles.yml/badge.svg)](https://github.com/alewman/i8080-python/actions/workflows/oracles.yml)
 
@@ -15,14 +19,18 @@ is stated.
 
 ## Status
 
-Certified at commit `fd47550` (2026-09-21) on Linux x86_64, CPython 3.14.4 and
-PyPy 7.3.20 (Python 3.11.13); re-verified at `18d2241` (2026-10-04) after the
+Certified at commit `f1b2f7f` (2026-09-21) on Linux x86_64, CPython 3.14.4 and
+PyPy 7.3.20 (Python 3.11.13); re-verified at `33ac4cb` (2026-10-04) after the
 ROM path for rung 5 moved from a hard-coded local layout to `$MAME_ROMPATH`/
 `$I8080_INVADERS_ZIP` (byte-identical trace, all 230,313 lines still match)
 and rung 3 (`8080EXM`) ran in CI for the first time, not just locally (all
 25 hardware CRCs, PyPy 3.11.16, 299 s). No core source changed between the
-two. Every rung of the ladder in
-[docs/handoff-brief.md](docs/handoff-brief.md) passes:
+two. (The history was rewritten on 2026-11-21 to drop a machine path; the records named the old
+hashes `fd47550` and `18d2241`. Matched by subject and tree: `33ac4cb` has `18d2241`'s tree
+exactly; `f1b2f7f` differs from `fd47550` only in that path, in `docs/mame-oracle.md`,
+`scripts/mame_trace.py` and `validation/mame_lockstep.py`, so the core is the same.) Every rung of
+the ladder in [docs/handoff-brief.md](docs/handoff-brief.md) passes, each with its command,
+count, commit and date in [docs/status.md](docs/status.md):
 
 | Rung | Oracle and tier | Result |
 | --- | --- | --- |

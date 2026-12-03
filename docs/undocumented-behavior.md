@@ -20,9 +20,10 @@ test that includes it passes on real chips and fails on any core that gets it
 wrong; the CRC does not say which formulation is right, only that the
 formulation below is one that produces the hardware value.
 
-## Status in this core (certified at `6c08ccd`)
+## Status in this core (certified at `8f33de6`)
 
-The core implements every rule on this page as written. At `6c08ccd`, all 25
+The core implements every rule on this page as written. At `8f33de6` (the record's `6c08ccd`
+before the history rewrite of 2026-11-21; the same core), all 25
 8080EXM groups print the hardware CRCs ([validation.md](validation.md)). So
 every **hardware-captured** row below, including the fixed flag bits, all AC
 rules, and the DAA formulation, now holds for this code, not only for the
