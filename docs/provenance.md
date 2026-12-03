@@ -47,3 +47,16 @@ paths.
 ## Owed
 
 - SPDX headers: 0 of 38 source files.
+
+## Moved out of the working tree
+
+- 2026-12-03: the git-ignored `tests/exercisers/` emptied, files moved unopened to
+  `/data/backup/licence-moveout-2026-12-03/i8080-python/tests/exercisers/` (licence
+  clean-up approved by Aubrey 2026-12-03): the GPL-2.0-or-later sources `8080PRE.MAC`,
+  `8080EXER.MAC`, `8080EXM.MAC` and the unlicensed `TST8080.ASM` (Microcosm 1980), and,
+  because neither this repository's records nor the family's sources.md settle whether
+  the binaries may be kept run-only in an MIT working tree, the `.COM` files too
+  (`8080PRE`, `8080EXER`, `8080EXM`, `TST8080`, and the proprietary `CPUTEST`). Never
+  committed. The tests now read them from `$I8080_EXERCISERS` (falling back to
+  `tests/exercisers/`); `scripts/fetch_exercisers.py` installs only the `.COM` files,
+  only into `$I8080_EXERCISERS` outside the repository, and no longer fetches the sources.

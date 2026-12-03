@@ -239,8 +239,14 @@ proper use of a detector.
 
 ## Pinned artifacts
 
+Since 2026-12-03 the exercisers are kept outside this MIT repository (they are
+GPL-2.0-or-later or unlicensed; run only): the tests read them from the
+directory named by `$I8080_EXERCISERS`, falling back to the old gitignored
+`tests/exercisers/` when it is unset, and `scripts/fetch_exercisers.py`
+installs only the `.COM` binaries there (the `.MAC`/`.ASM` sources below are
+a record of the pins, no longer fetched; docs/provenance.md). Before that date,
 `python scripts/fetch_exercisers.py` (add `--include-cputest` for the
-proprietary program) installs these into the gitignored `tests/exercisers/`,
+proprietary program) installed these into the gitignored `tests/exercisers/`,
 trying the immutable GitHub URL first and altairclone.com second, and refuses
 any byte stream whose SHA-256 differs. Run on 2026-09-12: all nine fetched from
 `raw.githubusercontent.com/superzazu/8080/274ffd700b81baabea99b0963bc1260b67132185/cpu_tests/`

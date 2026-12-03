@@ -15,8 +15,9 @@ venv/
 htmlcov/
 
 # External validation inputs; fetch them locally, never commit them.
-# scripts/fetch_exercisers.py fills tests/exercisers/ (GPL-2.0 and
-# proprietary CP/M programs); MAME traces and logs are host output.
+# The exercisers (GPL-2.0 and proprietary CP/M programs) live in
+# $I8080_EXERCISERS outside the tree since 2026-12-03; tests/exercisers/ was
+# their old place. MAME traces and logs are host output.
 tests/exercisers/
 tests/mame_traces/
 error.log

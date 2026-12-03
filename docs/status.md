@@ -11,6 +11,11 @@ corners met by invaders-python) came after and is not covered by the certificati
 
 ## Rungs
 
+The exercisers moved out of `tests/exercisers/` on 2026-12-03 (licence clean-up,
+docs/provenance.md): set `I8080_EXERCISERS` to their directory and read
+`tests/exercisers/X.COM` below as `$I8080_EXERCISERS/X.COM`; without it the
+exerciser tests skip.
+
 | Rung | Command | Count | Commit, date |
 | --- | --- | --- | --- |
 | Quick suite, today | `pytest -q` | 1,355 passed, 2 deselected; CPython 3.14.4 | `93e95c2` (the SPDX headers), 2026-12-02 |

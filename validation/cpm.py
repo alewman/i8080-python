@@ -10,7 +10,7 @@ exercisers execute ``LHLD 6; SPHL`` before their first BDOS call.
 
 Usage::
 
-    python -m validation.cpm tests/exercisers/8080PRE.COM
+    python -m validation.cpm "$I8080_EXERCISERS/8080PRE.COM"
 """
 
 from __future__ import annotations
@@ -244,7 +244,7 @@ def failures(name: str, output: str) -> list[str]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("program", type=Path, help="a .COM file from tests/exercisers/")
+    parser.add_argument("program", type=Path, help="a .COM file from $I8080_EXERCISERS")
     parser.add_argument("--max-instructions", type=int, default=None)
     parser.add_argument(
         "--trace",

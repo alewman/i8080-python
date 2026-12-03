@@ -90,8 +90,9 @@ before the next.
 
 ## Constraints
 
-- **No vendoring.** The exercisers stay in the gitignored
-  `tests/exercisers/` (`python scripts/fetch_exercisers.py`); ROMs are read
+- **No vendoring.** The exercisers stay outside the repository, in
+  `$I8080_EXERCISERS` (`python scripts/fetch_exercisers.py`, `.COM` only; until
+  2026-12-03 the gitignored `tests/exercisers/`); ROMs are read
   in place from the MAME ROM path; MAME logs stay out of the repository.
   `CPUTEST.COM` is proprietary and must never be committed.
 - **Pin everything.** Every claim names the exerciser hashes, the MAME

@@ -1,8 +1,13 @@
 # SPDX-License-Identifier: MIT
-"""Fetch the pinned CP/M 8080 exerciser programs into tests/exercisers/.
+"""Fetch the pinned CP/M 8080 exerciser programs into $I8080_EXERCISERS.
 
-Nothing fetched here is committed. Every file is pinned by SHA-256 to the
-bytes recorded in docs/validation.md, and each has two sources: an immutable
+The programs are GPL-2.0-or-later or carry no licence: since 2026-12-03 they
+are kept outside this MIT repository, in the directory the environment
+variable I8080_EXERCISERS names (the tests read it there), and only the .COM
+binaries are fetched, to be run; the .MAC/.ASM sources stay pinned below as a
+record and are never fetched (docs/provenance.md). Nothing fetched is committed.
+Every file is pinned by SHA-256 to the bytes recorded in docs/validation.md,
+and each has two sources: an immutable
 commit in superzazu/8080 on GitHub, and Mike Douglas's altairclone.com
 directory, from which the GitHub copies were taken (the hashes are identical).
 The immutable URL is tried first.
@@ -28,7 +33,8 @@ GITHUB_RAW = f"https://raw.githubusercontent.com/superzazu/8080/{GITHUB_REVISION
 ALTAIRCLONE = "https://altairclone.com/downloads/cpu_tests"
 
 ROOT = Path(__file__).resolve().parents[1]
-DESTINATION = ROOT / "tests" / "exercisers"
+DESTINATION = Path(os.environ.get("I8080_EXERCISERS") or "/nonexistent-set-I8080_EXERCISERS")
+SOURCE_SUFFIXES = (".MAC", ".ASM")  # pinned as a record, never fetched
 
 
 @dataclass(frozen=True)
@@ -161,9 +167,22 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--force", action="store_true", help="re-download files already present")
     args = parser.parse_args(argv)
+    if not os.environ.get("I8080_EXERCISERS"):
+        print(
+            "set I8080_EXERCISERS to a directory outside this repository; the exercisers "
+            "(GPL-2.0-or-later and unlicensed) are not kept in its working tree",
+            file=sys.stderr,
+        )
+        return 2
+    if DESTINATION.resolve().is_relative_to(ROOT):
+        print(f"I8080_EXERCISERS={DESTINATION} is inside this repository", file=sys.stderr)
+        return 2
 
     failures = 0
     for artifact in ARTIFACTS:
+        if artifact.name.endswith(SOURCE_SUFFIXES):
+            print(f"{artifact.name:14} not fetched (source; {artifact.license}; run-only binaries)")
+            continue
         if not artifact.default and not args.include_cputest:
             print(f"{artifact.name:14} skipped ({artifact.license}; pass --include-cputest)")
             continue
@@ -177,7 +196,8 @@ def main(argv: list[str] | None = None) -> int:
             f"{artifact.name:14} {status}; sha256 {artifact.sha256[:16]}... ok; {artifact.license}"
         )
     print(
-        f"destination: {DESTINATION} (gitignored; pinned to superzazu/8080@{GITHUB_REVISION[:12]})"
+        f"destination: {DESTINATION} (outside the repository;"
+        f" pinned to superzazu/8080@{GITHUB_REVISION[:12]})"
     )
     return 1 if failures else 0
 
